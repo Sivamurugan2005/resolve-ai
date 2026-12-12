@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How do I reset my VPN password?",
+    "source": "vpn.md"
+  },
+  {
+    "question": "What is the P1 incident response target?",
+    "source": "incidents.md"
+  },
+  {
+    "question": "How long are backup snapshots retained?",
+    "source": "backups.md"
+  },
+  {
+    "question": "How is privileged administrator access reviewed?",
+    "source": "access.md"
+  },
+  {
+    "question": "How do I report phishing emails?",
+    "source": "phishing.md"
+  },
+  {
+    "question": "What triggers cloud budget alerts?",
+    "source": "cloud.md"
+  },
+  {
+    "question": "What is required for production change approval?",
+    "source": "changes.md"
+  },
+  {
+    "question": "What are data classification levels?",
+    "source": "data.md"
+  },
+  {
+    "question": "When are corporate laptops eligible for replacement?",
+    "source": "assets.md"
+  },
+  {
+    "question": "How can I replace a lost MFA device?",
+    "source": "mfa.md"
+  },
+  {
+    "question": "How long do guest WiFi credentials last?",
+    "source": "network.md"
+  },
+  {
+    "question": "What are service desk operating hours?",
+    "source": "service.md"
+  },
+  {
+    "question": "How do I troubleshoot DNS failures?",
+    "source": "network.md"
+  },
+  {
+    "question": "What is the deployment rollback procedure?",
+    "source": "changes.md"
+  },
+  {
+    "question": "What is the capital of Argentina?",
+    "source": null
+  },
+  {
+    "question": "Explain photosynthesis in plants",
+    "source": null
+  },
+  {
+    "question": "Who won the cricket championship?",
+    "source": null
+  },
+  {
+    "question": "What is the boiling point of mercury?",
+    "source": null
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "answer": "A P1 critical incident is a complete outage affecting critical services. The incident commander must acknowledge the incident within 15 minutes, initiate an incident bridge, and publish status updates every 30 minutes. [1]",
+  "mode": "extractive",
+  "sources": [
+    {
+      "id": "incidents.md#1",
+      "source": "incidents.md",
+      "heading": "P1 incident response target",
+      "text": "A P1 critical incident is a complete outage affecting critical services. The incident commander must acknowledge the incident within 15 minutes, initiate an incident bridge, and publish status updates every 30 minutes.",
+      "score": 11.847,
+      "citation": 1
+    },
+    {
+      "id": "incidents.md#2",
+      "source": "incidents.md",
+      "heading": "P2 incident escalation",
+      "text": "A P2 high-priority incident affects a major feature with a workaround. Acknowledge within 60 minutes and escalate to the service owner when the restoration target is threatened.",
+      "score": 5.262,
+      "citation": 2
+    },
+    {
+      "id": "network.md#2",
+      "source": "network.md",
+      "heading": "DNS incident troubleshooting",
+      "text": "Check the configured DNS resolver, test name resolution, and compare results across affected networks. Escalate persistent DNS failures to the network operations team.",
+      "score": 1.994,
+      "citation": 3
+    }
+  ]
+}

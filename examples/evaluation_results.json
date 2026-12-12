@@ -1,0 +1,164 @@
+{
+  "cases": 18,
+  "retrieval_recall_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "out_of_scope_abstention": 1.0,
+  "details": [
+    {
+      "question": "How do I reset my VPN password?",
+      "expected_source": "vpn.md",
+      "retrieved_sources": [
+        "vpn.md",
+        "phishing.md",
+        "vpn.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is the P1 incident response target?",
+      "expected_source": "incidents.md",
+      "retrieved_sources": [
+        "incidents.md",
+        "incidents.md",
+        "network.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How long are backup snapshots retained?",
+      "expected_source": "backups.md",
+      "retrieved_sources": [
+        "backups.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How is privileged administrator access reviewed?",
+      "expected_source": "access.md",
+      "retrieved_sources": [
+        "access.md",
+        "cloud.md",
+        "access.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How do I report phishing emails?",
+      "expected_source": "phishing.md",
+      "retrieved_sources": [
+        "phishing.md",
+        "phishing.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What triggers cloud budget alerts?",
+      "expected_source": "cloud.md",
+      "retrieved_sources": [
+        "cloud.md",
+        "cloud.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is required for production change approval?",
+      "expected_source": "changes.md",
+      "retrieved_sources": [
+        "changes.md",
+        "access.md",
+        "assets.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What are data classification levels?",
+      "expected_source": "data.md",
+      "retrieved_sources": [
+        "data.md",
+        "data.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "When are corporate laptops eligible for replacement?",
+      "expected_source": "assets.md",
+      "retrieved_sources": [
+        "assets.md",
+        "phishing.md",
+        "mfa.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How can I replace a lost MFA device?",
+      "expected_source": "mfa.md",
+      "retrieved_sources": [
+        "mfa.md",
+        "phishing.md",
+        "mfa.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How long do guest WiFi credentials last?",
+      "expected_source": "network.md",
+      "retrieved_sources": [
+        "network.md",
+        "phishing.md",
+        "phishing.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What are service desk operating hours?",
+      "expected_source": "service.md",
+      "retrieved_sources": [
+        "service.md",
+        "service.md",
+        "phishing.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How do I troubleshoot DNS failures?",
+      "expected_source": "network.md",
+      "retrieved_sources": [
+        "network.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is the deployment rollback procedure?",
+      "expected_source": "changes.md",
+      "retrieved_sources": [
+        "changes.md",
+        "changes.md"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is the capital of Argentina?",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "passed": true
+    },
+    {
+      "question": "Explain photosynthesis in plants",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "passed": true
+    },
+    {
+      "question": "Who won the cricket championship?",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "passed": true
+    },
+    {
+      "question": "What is the boiling point of mercury?",
+      "expected_source": null,
+      "retrieved_sources": [],
+      "passed": true
+    }
+  ]
+}
